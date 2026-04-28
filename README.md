@@ -1,23 +1,29 @@
-# PetCare Connect - Documentos Legales
+# Glyboo - Documentos Legales
 
-Este repositorio contiene los documentos legales de la aplicación móvil **PetCare Connect**.
+Este repositorio contiene los documentos legales de la aplicación móvil **Glyboo**.
 
 ## Documentos Disponibles
 
 - [Política de Privacidad](./privacidad.html)
 - [Términos y Condiciones](./terminos.html)
 
-## Acerca de PetCare Connect
+## Acerca de Glyboo
 
-PetCare Connect es una aplicación móvil que conecta a dueños de mascotas con cuidadores profesionales en España.
+Glyboo es una aplicación móvil que conecta a dueños de mascotas con cuidadores de confianza en España.
+
+**Tu mascota en buenas manos.**
 
 **Características principales:**
 - Búsqueda de cuidadores verificados
 - Sistema de reservas y pagos seguros
-- Chat en tiempo real
 - Sistema de reseñas y valoraciones
 - Notificaciones push
 
+## Contacto
+
+Email: soporte@glyboo.com
+Web: glyboo.com
+
 ---
 
-**Última actualización:** 5 de enero de 2025
+**Última actualización:** 28 de abril de 2026

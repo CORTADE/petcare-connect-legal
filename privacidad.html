@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidad - PetCare Connect</title>
+    <title>Política de Privacidad - Glyboo</title>
+    <link rel="icon" type="image/png" href="./glyboo_icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             line-height: 1.6;
             color: #333;
             max-width: 800px;
@@ -17,21 +21,40 @@
         .container {
             background-color: white;
             padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(29, 53, 87, 0.08);
+        }
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .header-logo img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+        }
+        .header-logo span {
+            font-size: 20px;
+            font-weight: 800;
+            color: #1D3557;
         }
         h1 {
-            color: #0a7ea4;
-            border-bottom: 3px solid #0a7ea4;
+            color: #1D3557;
+            border-bottom: 3px solid #1D3557;
             padding-bottom: 10px;
+            font-weight: 800;
         }
         h2 {
-            color: #0a7ea4;
+            color: #0A7EA4;
             margin-top: 30px;
+            font-weight: 700;
         }
         h3 {
             color: #555;
             margin-top: 20px;
+            font-weight: 600;
         }
         ul, ol {
             padding-left: 25px;
@@ -47,8 +70,9 @@
         .contact-box {
             background-color: #e6f4fe;
             padding: 20px;
-            border-radius: 5px;
+            border-radius: 8px;
             margin-top: 30px;
+            border-left: 4px solid #0A7EA4;
         }
         .footer {
             margin-top: 40px;
@@ -59,22 +83,29 @@
             font-size: 14px;
         }
         a {
-            color: #0a7ea4;
+            color: #0A7EA4;
             text-decoration: none;
+            font-weight: 600;
         }
         a:hover {
             text-decoration: underline;
+            color: #1D3557;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Política de Privacidad de PetCare Connect</h1>
-        <p class="update-date"><strong>Última actualización:</strong> 5 de enero de 2025</p>
+        <div class="header-logo">
+            <img src="./glyboo_icon.png" alt="Glyboo">
+            <span>Glyboo</span>
+        </div>
+
+        <h1>Política de Privacidad de Glyboo</h1>
+        <p class="update-date"><strong>Última actualización:</strong> 28 de abril de 2026</p>
 
         <h2>Introducción</h2>
-        <p>PetCare Connect ("nosotros", "nuestro" o "la aplicación") se compromete a proteger la privacidad de sus usuarios. Esta Política de Privacidad explica cómo recopilamos, usamos, compartimos y protegemos la información personal cuando utiliza nuestra aplicación móvil.</p>
-        <p>Al utilizar PetCare Connect, usted acepta las prácticas descritas en esta política. Si no está de acuerdo con estos términos, le rogamos que no utilice la aplicación.</p>
+        <p>Glyboo ("nosotros", "nuestro" o "la aplicación") se compromete a proteger la privacidad de sus usuarios. Esta Política de Privacidad explica cómo recopilamos, usamos, compartimos y protegemos la información personal cuando utiliza nuestra aplicación móvil.</p>
+        <p>Al utilizar Glyboo, usted acepta las prácticas descritas en esta política. Si no está de acuerdo con estos términos, le rogamos que no utilice la aplicación.</p>
 
         <h2>Información que Recopilamos</h2>
 
@@ -88,7 +119,7 @@
             <li>Número de teléfono</li>
             <li>Dirección postal y ubicación geográfica</li>
             <li>Fotografía de perfil (opcional)</li>
-            <li>Información de pago (procesada de forma segura a través de Stripe)</li>
+            <li>Información de pago (procesada de forma segura por nuestro procesador de pagos externo certificado bajo el estándar PCI-DSS)</li>
         </ul>
 
         <p><strong>Para dueños de mascotas:</strong></p>
@@ -121,9 +152,9 @@
         <h3>Información de Terceros</h3>
         <p>Podemos recibir información sobre usted de terceros, como:</p>
         <ul>
-            <li>Proveedores de autenticación (Google, Apple) si utiliza inicio de sesión social</li>
-            <li>Procesadores de pago (Stripe) para verificar transacciones</li>
-            <li>Servicios de análisis y publicidad</li>
+            <li>Proveedores de autenticación (Google) si utiliza inicio de sesión social</li>
+            <li>Procesadores de pago para verificar transacciones</li>
+            <li>Servicios de análisis</li>
         </ul>
 
         <h2>Cómo Utilizamos su Información</h2>
@@ -175,8 +206,8 @@
         <h3>Con Proveedores de Servicios</h3>
         <p>Compartimos información con terceros que nos ayudan a operar la aplicación:</p>
         <ul>
-            <li><strong>Stripe:</strong> Procesamiento seguro de pagos</li>
-            <li><strong>Servicios de hosting:</strong> Almacenamiento de datos en servidores seguros</li>
+            <li><strong>Procesador de pagos externo:</strong> Procesamiento seguro de pagos certificado bajo el estándar PCI-DSS</li>
+            <li><strong>Servicios de hosting en la nube:</strong> Almacenamiento de datos en servidores seguros</li>
             <li><strong>Servicios de análisis:</strong> Comprensión del uso de la aplicación</li>
             <li><strong>Proveedores de notificaciones:</strong> Envío de alertas push</li>
         </ul>
@@ -187,7 +218,7 @@
         <ul>
             <li>Cumplir con procesos legales o solicitudes gubernamentales</li>
             <li>Hacer cumplir nuestros Términos y Condiciones</li>
-            <li>Proteger los derechos, propiedad o seguridad de PetCare Connect, nuestros usuarios o el público</li>
+            <li>Proteger los derechos, propiedad o seguridad de Glyboo, nuestros usuarios o el público</li>
             <li>Prevenir o investigar posibles actividades ilegales</li>
         </ul>
 
@@ -195,11 +226,10 @@
         <p>Implementamos medidas técnicas y organizativas apropiadas para proteger su información personal contra acceso no autorizado, alteración, divulgación o destrucción, incluyendo:</p>
         <ul>
             <li>Cifrado de datos en tránsito y en reposo (SSL/TLS)</li>
-            <li>Almacenamiento seguro de contraseñas mediante hash con bcrypt</li>
-            <li>Autenticación de dos factores (opcional)</li>
+            <li>Almacenamiento seguro de contraseñas mediante hash</li>
             <li>Controles de acceso estrictos a datos personales</li>
             <li>Auditorías de seguridad periódicas</li>
-            <li>Cumplimiento con estándares de seguridad de la industria (PCI-DSS para pagos)</li>
+            <li>Cumplimiento con estándares de seguridad de la industria (PCI-DSS para pagos a través de procesadores externos certificados)</li>
         </ul>
         <p>Sin embargo, ningún método de transmisión por Internet o almacenamiento electrónico es 100% seguro. No podemos garantizar la seguridad absoluta de su información.</p>
 
@@ -236,7 +266,7 @@
             <li>Esto no afectará la legalidad del procesamiento previo</li>
         </ul>
 
-        <p>Para ejercer estos derechos, contáctenos en <strong>soporte@petcareconnect.com</strong>. Responderemos a su solicitud dentro de los 30 días.</p>
+        <p>Para ejercer estos derechos, contáctenos en <strong>soporte@glyboo.com</strong>. Responderemos a su solicitud dentro de los 30 días.</p>
 
         <h2>Retención de Datos</h2>
         <p>Conservamos su información personal durante el tiempo necesario para cumplir con los propósitos descritos en esta política, a menos que la ley requiera o permita un período de retención más largo.</p>
@@ -250,10 +280,10 @@
         </ul>
 
         <h2>Privacidad de Menores</h2>
-        <p>PetCare Connect no está dirigida a menores de 18 años. No recopilamos intencionalmente información personal de menores. Si descubrimos que hemos recopilado información de un menor sin el consentimiento parental verificable, eliminaremos esa información de inmediato.</p>
+        <p>Glyboo no está dirigida a menores de 18 años. No recopilamos intencionalmente información personal de menores. Si descubrimos que hemos recopilado información de un menor sin el consentimiento parental verificable, eliminaremos esa información de inmediato.</p>
 
         <h2>Cookies y Tecnologías Similares</h2>
-        <p>PetCare Connect utiliza cookies y tecnologías similares para mejorar su experiencia. Las cookies son pequeños archivos de texto almacenados en su dispositivo.</p>
+        <p>Glyboo utiliza cookies y tecnologías similares para mejorar su experiencia. Las cookies son pequeños archivos de texto almacenados en su dispositivo.</p>
         <p><strong>Tipos de cookies que utilizamos:</strong></p>
         <ul>
             <li><strong>Esenciales:</strong> Necesarias para el funcionamiento básico de la aplicación</li>
@@ -269,8 +299,8 @@
             <h2>Contacto</h2>
             <p>Si tiene preguntas sobre esta Política de Privacidad, puede contactarnos:</p>
             <p>
-                <strong>PetCare Connect</strong><br>
-                Email: soporte@petcareconnect.com
+                <strong>Glyboo</strong><br>
+                Email: soporte@glyboo.com
             </p>
         </div>
 
@@ -287,7 +317,7 @@
             <p><strong>Esta Política de Privacidad cumple con:</strong></p>
             <p>Reglamento General de Protección de Datos (RGPD) de la UE<br>
             Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)<br>
-            Políticas de Google Play Store y Apple App Store</p>
+            Políticas de Google Play Store</p>
         </div>
     </div>
 </body>
